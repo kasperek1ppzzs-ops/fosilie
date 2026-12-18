@@ -296,6 +296,41 @@ const FOSSILS_DATA = [
     scaleImage: "assets/scale_trilobite.jpg",
     image: "assets/trilobite_life.jpg",
     badgeColor: "#d97706"
+  },
+  {
+    id: "knightia",
+    name: "Knightia eocaena",
+    commonName: "Knightia",
+    category: "marine",
+    fossilType: "Originálna fosílna ryba v bridlicovej platni (90 × 65 mm, dĺžka ryby 55 mm, exemplár č. 276, nález 1994)",
+    period: "Eocén (treťohory)",
+    shortPeriod: "Eocén (50 mil. r.)",
+    age: "cca 50 miliónov rokov",
+    location: "Green River Formation, Wyoming, USA",
+    dimensions: "Platňa: 90 × 65 mm | Dĺžka ryby: 55 mm",
+    diet: "Planktón a drobné bezstavovce (filtrátor)",
+    highlight: "Najhojnejšia fosílna ryba sveta z legendárneho jazera Green River!",
+    sizeComparison: {
+      humanHeight: "1,8 m (180 cm)",
+      creatureLength: "5,5 cm",
+      lengthRatio: "Človek je 33× vyšší než dĺžka tejto ryby",
+      weightInHumans: "Vážila pár desiatok gramov",
+      scalePercentage: 12,
+      humanScalePercentage: 100,
+      funAnalogy: "Knightia sa pohodlne zmestí na dlaň. Pred 50 miliónmi rokov však jej obrovské húfy zapĺňali sladkovodné jazerá dnešného Wyomingu a boli potravou pre dravé ryby, krokodíly aj vtáky."
+    },
+    fossilDescription: "Na tento exemplár sa pozeráte vo vitrínke: Kompletná kostra malej sladkovodnej ryby zachovaná v svetlej vápencovej bridlici. Viditeľná je chrbtica, rebrá, plutvy aj lebka. Platňa meria 90 × 65 mm, samotná ryba 55 mm. Exemplár č. 276 pochádza z Wyomingu a bol nájdený v roku 1994.",
+    story: "Knightia žila v eocéne v sústave obrovských sladkovodných jazier Green River, ktoré pokrývali dnešný Wyoming, Utah a Colorado. Jemné jazerné sedimenty a chýbajúci kyslík pri dne zachovali ryby v dokonalom stave vrátane jemných kostí a šupín.",
+    trivia: [
+      { tag: "🐟 NAJHOJNEJŠIA FOSÍLNA RYBA", title: "Milióny exemplárov z jedného jazera", text: "Knightia je najčastejšie nachádzanou fosílnou rybou na svete. V lomoch Green River sa jej nachádzajú celé vrstvy, pretože po náhlych úhynoch klesali celé húfy na dno jazera." },
+      { tag: "🌋 JAZERO POD SOPKAMI", title: "Popol zachoval ryby ako v knihe", text: "Do jazera pravidelne padal sopečný popol z okolitých sopiek. Jemné vrstvy vápenca a popola vytvorili platne, ktoré sa dnes štiepia ako stránky knihy a odhaľujú ryby v pôvodnej polohe." },
+      { tag: "🦴 PRÍBUZNÁ SLEĎOV", title: "Praveký príbuzný dnešných sleďov", text: "Knightia patrila do skupiny sleďovitých rýb. Na rozdiel od dnešných morských sleďov však žila v sladkej vode a živila sa planktónom, ktorý filtrovala z vody." }
+    ],
+    fossilImage: "assets/knightia_fossil.jpg",
+    creatureImage: "assets/knightia_detail.jpg",
+    scaleImage: "assets/knightia_detail2.jpg",
+    image: "assets/knightia_fossil.jpg",
+    badgeColor: "#0e7490"
   }
 ];
 
