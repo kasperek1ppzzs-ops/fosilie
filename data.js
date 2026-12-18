@@ -327,8 +327,8 @@ const FOSSILS_DATA = [
       { tag: "🦴 PRÍBUZNÁ SLEĎOV", title: "Praveký príbuzný dnešných sleďov", text: "Knightia patrila do skupiny sleďovitých rýb. Na rozdiel od dnešných morských sleďov však žila v sladkej vode a živila sa planktónom, ktorý filtrovala z vody." }
     ],
     fossilImage: "assets/knightia_fossil.jpg",
-    creatureImage: "assets/knightia_detail.jpg",
-    scaleImage: "assets/knightia_detail2.jpg",
+    creatureImage: "assets/knightia_life.jpg",
+    scaleImage: "assets/scale_knightia.jpg",
     image: "assets/knightia_fossil.jpg",
     badgeColor: "#0e7490"
   }
